@@ -1,7 +1,7 @@
 {
   "sun-secure-spf50": {
     "stato": "sopra",
-    "ultimo_prezzo": 18.79,
+    "ultimo_prezzo": 19.23,
     "minimo_notificato": null,
     "soglia": 12.0,
     "errori_consecutivi": 0,
@@ -10,7 +10,7 @@
   },
   "supradyn-ricarica-60": {
     "stato": "sopra",
-    "ultimo_prezzo": 15.68,
+    "ultimo_prezzo": 15.86,
     "minimo_notificato": null,
     "soglia": 15.0,
     "errori_consecutivi": 0,
@@ -36,16 +36,13 @@
     "destinatari_notificati": []
   },
   "topialyse-gel-lavant-1l": {
-    "stato": "sotto",
-    "ultimo_prezzo": 8.2,
-    "minimo_notificato": 8.02,
+    "stato": "sopra",
+    "ultimo_prezzo": 11.25,
+    "minimo_notificato": null,
     "soglia": 10.0,
     "errori_consecutivi": 0,
     "errore_notificato": false,
-    "destinatari_notificati": [
-      "EMAIL_ME",
-      "EMAIL_LEO"
-    ]
+    "destinatari_notificati": []
   },
   "curasept-prevent-dentifricio-75ml": {
     "stato": "sopra",
@@ -78,7 +75,7 @@
   },
   "sinogel-siringa-intra-articolare-3ml": {
     "stato": "sopra",
-    "ultimo_prezzo": 108.77,
+    "ultimo_prezzo": 108.72,
     "minimo_notificato": null,
     "soglia": 100.0,
     "destinatari_notificati": [],
