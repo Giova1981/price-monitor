@@ -37,7 +37,7 @@
   },
   "topialyse-gel-lavant-1l": {
     "stato": "sotto",
-    "ultimo_prezzo": 8.02,
+    "ultimo_prezzo": 8.2,
     "minimo_notificato": 8.02,
     "soglia": 10.0,
     "errori_consecutivi": 0,
@@ -69,7 +69,7 @@
   },
   "curasept-prevent-collutorio-300ml": {
     "stato": "sopra",
-    "ultimo_prezzo": 6.16,
+    "ultimo_prezzo": 6.15,
     "minimo_notificato": null,
     "soglia": 5.0,
     "destinatari_notificati": [],
@@ -78,7 +78,7 @@
   },
   "sinogel-siringa-intra-articolare-3ml": {
     "stato": "sopra",
-    "ultimo_prezzo": 108.8,
+    "ultimo_prezzo": 108.77,
     "minimo_notificato": null,
     "soglia": 100.0,
     "destinatari_notificati": [],
