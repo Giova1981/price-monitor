@@ -1,7 +1,7 @@
 {
   "sun-secure-spf50": {
     "stato": "sopra",
-    "ultimo_prezzo": 18.79,
+    "ultimo_prezzo": 19.06,
     "minimo_notificato": null,
     "soglia": 12.0,
     "errori_consecutivi": 0,
@@ -37,8 +37,8 @@
   },
   "topialyse-gel-lavant-1l": {
     "stato": "sotto",
-    "ultimo_prezzo": 8.17,
-    "minimo_notificato": 8.17,
+    "ultimo_prezzo": 8.0,
+    "minimo_notificato": 8.0,
     "soglia": 10.0,
     "errori_consecutivi": 0,
     "errore_notificato": false,
