@@ -49,7 +49,7 @@
   },
   "curasept-prevent-dentifricio-75ml": {
     "stato": "sopra",
-    "ultimo_prezzo": 4.87,
+    "ultimo_prezzo": 5.14,
     "minimo_notificato": null,
     "soglia": 4.0,
     "destinatari_notificati": [],
@@ -57,13 +57,11 @@
     "errore_notificato": false
   },
   "forhans-scov-comfort-touch-40p": {
-    "stato": "sotto",
-    "ultimo_prezzo": 1.43,
-    "minimo_notificato": 1.19,
+    "stato": "sopra",
+    "ultimo_prezzo": 2.89,
+    "minimo_notificato": null,
     "soglia": 2.7,
-    "destinatari_notificati": [
-      "EMAIL_ME"
-    ],
+    "destinatari_notificati": [],
     "errori_consecutivi": 0,
     "errore_notificato": false
   },
@@ -78,7 +76,7 @@
   },
   "sinogel-siringa-intra-articolare-3ml": {
     "stato": "sopra",
-    "ultimo_prezzo": 110.88,
+    "ultimo_prezzo": 111.26,
     "minimo_notificato": null,
     "soglia": 100.0,
     "destinatari_notificati": [],
