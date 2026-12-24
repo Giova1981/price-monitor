@@ -1,7 +1,7 @@
 {
   "sun-secure-spf50": {
     "stato": "sopra",
-    "ultimo_prezzo": 19.06,
+    "ultimo_prezzo": 19.01,
     "minimo_notificato": null,
     "soglia": 12.0,
     "errori_consecutivi": 0,
@@ -10,7 +10,7 @@
   },
   "supradyn-ricarica-60": {
     "stato": "sopra",
-    "ultimo_prezzo": 15.68,
+    "ultimo_prezzo": 15.86,
     "minimo_notificato": null,
     "soglia": 15.0,
     "errori_consecutivi": 0,
@@ -18,13 +18,15 @@
     "destinatari_notificati": []
   },
   "citoethyl-3x15ml": {
-    "stato": "sopra",
-    "ultimo_prezzo": 14.23,
-    "minimo_notificato": null,
+    "stato": "sotto",
+    "ultimo_prezzo": 12.34,
+    "minimo_notificato": 12.34,
     "soglia": 14.0,
     "errori_consecutivi": 0,
     "errore_notificato": false,
-    "destinatari_notificati": []
+    "destinatari_notificati": [
+      "EMAIL_ME"
+    ]
   },
   "sun-secure-spf30": {
     "stato": "sopra",
@@ -37,7 +39,7 @@
   },
   "topialyse-gel-lavant-1l": {
     "stato": "sotto",
-    "ultimo_prezzo": 8.0,
+    "ultimo_prezzo": 8.08,
     "minimo_notificato": 8.0,
     "soglia": 10.0,
     "errori_consecutivi": 0,
@@ -76,7 +78,7 @@
   },
   "sinogel-siringa-intra-articolare-3ml": {
     "stato": "sopra",
-    "ultimo_prezzo": 110.88,
+    "ultimo_prezzo": 112.54,
     "minimo_notificato": null,
     "soglia": 100.0,
     "destinatari_notificati": [],
