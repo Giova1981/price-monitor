@@ -10,7 +10,7 @@
   },
   "supradyn-ricarica-60": {
     "stato": "sopra",
-    "ultimo_prezzo": 15.86,
+    "ultimo_prezzo": 15.9,
     "minimo_notificato": null,
     "soglia": 15.0,
     "errori_consecutivi": 0,
